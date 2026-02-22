@@ -1,0 +1,25 @@
+enabled: false
+duration: 900
+
+messages:
+  start:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&a&lPEACE TIME!"
+    - "&7Hearts stolen reduced by &a50%&7!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  end:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&7&lPeace Time &7has ended!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  interval:
+    - "&7Peace Time active for another &a%time_left%&7!"
+  interval-seconds: 120
+
+valid-worlds: []
+
+multipliers:
+  lifesteal: 0.5
+  mob-drops: 1.0
+  player-kill-drops: 1.0
+  mob-health: 1.0
+  mob-damage: 1.0

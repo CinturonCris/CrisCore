@@ -1,0 +1,20 @@
+name: "&6Super Helmet"
+material: PAPER
+lore:
+  - "&7Super helmet can help you in the fight!"
+  - "&7"
+  - "&7Passive Effects:"
+  - "&a+ 3 Armor"
+  - "&a+ 2 Regeneration"
+  - "&a+ 5 Strength"
+  - "&a+ 1.2 Movement Speed"
+Enchants:
+  - PROTECTION,4
+  - AQUA_AFFINITY,1
+passive-actions:
+  when: HEAD  # Options: INVENTORY, HAND, OFF_HAND, ALL_HANDS, HEAD, CHESTPLATE, LEGGINGS, BOOTS
+  your_passive0: # can be any name
+    - INCREASE_ARMOR,3
+    - REGENERATION,2
+    - INCREASE_STRENGTH,5
+    - BOOST_SPEED,1.2

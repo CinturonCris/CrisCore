@@ -1,0 +1,49 @@
+name: CrisStealCore
+version: a-1.0.3
+main: c.cris.CrisStealCore.Main
+api-version: '1.21'
+authors: [CinturonCris]
+description: A comprehensive Lifesteal plugin with custom items, heart shop, and advanced features
+softdepend: [Vault, PlaceholderAPI]
+commands:
+  hearts:
+    description: Show your hearts
+    usage: /hearts
+  criscore:
+    description: Main CrisCore command
+    aliases: [cc]
+  criscoreadmin:
+    description: Admin CrisCore command
+    permission: criscore.admin
+  withdrawheart:
+    description: Withdraw hearts as items
+  redeemheart:
+    description: Redeem a heart item
+  stats:
+    description: Show your CrisCore stats
+  coins:
+    description: Check your coins balance
+    usage: /coins
+    aliases: [balance, money]
+  msg:
+    description: Send a private message to a player
+    usage: /msg <player> <message>
+    aliases: [tell, whisper, w]
+  tell:
+    description: Send a private message to a player
+    usage: /tell <player> <message>
+    aliases: [msg, whisper, w]
+  r:
+    description: Reply to the last private message
+    usage: /r <message>
+    aliases: [reply]
+    
+permissions:
+  criscore.chat.color:
+    description: Allows using color codes in chat (&a, &b, etc.)
+    default: false
+  criscore.chat.rgb:
+    description: Allows using RGB colors in chat (includes colors)
+    default: false
+  criscore.admin:
+    default: op

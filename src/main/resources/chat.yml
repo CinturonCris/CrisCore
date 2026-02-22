@@ -1,0 +1,69 @@
+# Chat Configuration
+# ===================
+
+# Enable/disable chat customization
+enabled: true
+
+# Chat Format
+# Placeholders: {displayname}, {username}, {world}, {message}
+# Supports colors (&a, &b, etc.) and RGB (&#RRGGBB)
+chat:
+  format: "&7{displayname} &f{message}"
+  
+  # Permissions for colors
+  permissions:
+    colors: "criscore.chat.color"  # Permission for basic colors (&a, &b, etc.)
+    rgb: "criscore.chat.rgb"        # Permission for RGB colors (includes colors)
+  
+  # Hover messages (shown when hovering over player name in chat)
+  # Edit line by line, supports placeholders
+  hover-messages:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&c❤ &7Hearts: &c{hearts} &7{hearts_symbol}"
+    - "&7Kills: &a{kills} &7| &cDeaths: &c{deaths}"
+    - "&7K/D Ratio: &e{kd_ratio}"
+    - "&7Hearts Stolen: &c{stolen} &7| &7Lost: &c{lost}"
+    - "&7Level: &b{level} &7| &7Health: &c{health}/20"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&eClick to send private message!"
+  
+  # Click command when clicking on player name
+  # Options: "msg {player} ", "tell {player} ", or "none" to disable
+  click-command: "/msg {player} "
+
+# Private Message Commands (/msg, /tell)
+commands:
+  msg:
+    usage: "&cUsage: /msg <player> <message>"
+    player-not-found: "&cPlayer not found: {player}"
+    cannot-message-self: "&cYou cannot message yourself."
+    sender-format: "&7[&eYou &7-> &e{receiver}&7] &f{message}"
+    receiver-format: "&7[&e{sender} &7-> &eYou&7] &f{message}"
+  
+  tell:
+    # Uses same format as /msg
+    usage: "&cUsage: /tell <player> <message>"
+    player-not-found: "&cPlayer not found: {player}"
+    cannot-message-self: "&cYou cannot message yourself."
+    sender-format: "&7[&eYou &7-> &e{receiver}&7] &f{message}"
+    receiver-format: "&7[&e{sender} &7-> &eYou&7] &f{message}"
+  
+  reply:
+    usage: "&cUsage: /r <message>"
+    no-one-to-reply: "&cYou have no one to reply to."
+    player-offline: "&cThat player is offline."
+
+# Placeholders available in hover messages:
+# - {player} - Player name
+# - {displayname} - Player display name
+# - {hearts} - Current hearts
+# - {hearts_symbol} - Heart symbol (❤)
+# - {kills} - Total kills
+# - {deaths} - Total deaths
+# - {stolen} - Hearts stolen
+# - {lost} - Hearts lost
+# - {kd_ratio} - Kill/Death ratio
+# - {world} - Current world
+# - {level} - Player level
+# - {health} - Current health
+# Also supports PlaceholderAPI placeholders if installed

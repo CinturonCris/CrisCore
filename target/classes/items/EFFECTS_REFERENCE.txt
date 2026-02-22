@@ -1,0 +1,219 @@
+# ==========================================
+# CrisSMPCore Effects Reference Guide
+# ==========================================
+# This file contains all available sound and particle effects
+# Copy the effects you want to use in your custom items
+#
+# Usage in item files (inside activators section):
+# activators:
+#   example_activator: #Name you want
+#     option: ALL_CLICK
+#     sound: "SOUND_NAME"
+#     particles-success: "PARTICLE_NAME"
+#    extras-success:
+#      title:
+#        message: "&aMessage here"
+#        fade-in: 5
+#        stay: 40
+#        fade-out: 10
+#      subtitle:
+#        message: "&7Great plugin!"
+#      actionbar:
+#        message: "&eGreat plugin &7activated!"
+#     commands:
+#       - "your command here"
+#     messages:
+#       on-cooldown: "Cooldown message"
+#       denied_sound: "DENIED_SOUND_NAME"
+#       particles-denied: "DENIED_PARTICLE_NAME"
+#       when-using: "Success message"
+#    extras-denied:
+#      title:
+#        message: "&c&lMenssage here"
+#        fade-in: 5
+#        stay: 40
+#        fade-out: 10
+#      subtitle:
+#        message: "&7sadly!"
+#      actionbar:
+#        message: "&cactivation failed!"
+
+# ==========================================
+# SOUND EFFECTS
+# ==========================================
+# Popular Sounds:
+# - "ENTITY_PLAYER_LEVELUP" - Level up sound
+# - "ENTITY_EXPERIENCE_ORB_PICKUP" - XP pickup
+# - "ENTITY_ENDERMAN_TELEPORT" - Teleport sound
+# - "ENTITY_WITCH_AMBIENT" - Witch cackle
+# - "ENTITY_VILLAGER_YES" - Villager happy
+# - "ENTITY_VILLAGER_NO" - Villager angry
+# - "ENTITY_IRON_GOLEM_ATTACK" - Iron golem attack
+# - "ENTITY_ENDER_DRAGON_GROWL" - Dragon growl
+# - "ENTITY_LIGHTNING_BOLT_THUNDER" - Thunder
+# - "BLOCK_FIRE_AMBIENT" - Fire crackling
+# - "BLOCK_WATER_AMBIENT" - Water sounds
+# - "BLOCK_GLASS_BREAK" - Glass breaking
+# - "BLOCK_NOTE_BLOCK_BASS" - Low note
+# - "BLOCK_NOTE_BLOCK_PLING" - High note
+# - "ENTITY_GENERIC_EXPLODE" - Explosion
+# - "ENTITY_SLIME_JUMP" - Slime jump
+# - "ENTITY_SPIDER_AMBIENT" - Spider hiss
+
+# ==========================================
+# PARTICLE EFFECTS
+# ==========================================
+# Basic Particles:
+# - "HEART" - Hearts floating up
+# - "VILLAGER_HAPPY" - Green sparkles
+# - "VILLAGER_ANGRY" - Red angry particles
+# - "SMOKE_NORMAL" - Small smoke
+# - "SMOKE_LARGE" - Large smoke
+# - "FLAME" - Fire particles
+# - "LAVA" - Lava droplets
+# - "WATER_SPLASH" - Water splash
+# - "BUBBLE_POP" - Bubbles
+# - "SNOWFLAKE" - Snow particles
+# - "ITEM_SNOWBALL" - Snowball particles
+
+# Magic Particles:
+# - "PORTAL" - Purple portal particles
+# - "ENCHANT" - Enchantment sparkles
+# - "SPELL_WITCH" - Purple magic particles
+# - "SPELL_MOB" - Colored magic particles
+# - "DRAGON_BREATH" - Dragon breath cloud
+# - "ELECTRIC_SPARK" - Lightning sparks
+# - "CRIT" - Critical hit stars
+# - "SWEEP_ATTACK" - Sweep attack particles
+
+# Explosive Particles:
+# - "EXPLOSION_NORMAL" - Small explosion
+# - "EXPLOSION_LARGE" - Large explosion
+# - "FIREWORKS_SPARK" - Firework sparks
+
+# Special Particles:
+# - "WITCH" - Witch particles
+# - "SLIME" - Slime particles
+# - "SPLASH" - Water splash
+# - "VILLAGER_WORK_FARMER" - Farmer particles
+# - "VILLAGER_WORK_LIBRARIAN" - Librarian particles
+# - "VILLAGER_WORK_CARTOGRAPHER" - Cartographer particles
+# - "VILLAGER_WORK_CLERIC" - Cleric particles
+# - "VILLAGER_WORK_ARMORER" - Armorer particles
+# - "VILLAGER_WORK_WEAPONSMITH" - Weaponsmith particles
+# - "VILLAGER_WORK_TOOLSMITH" - Toolsmith particles
+# - "VILLAGER_WORK_BUTCHER" - Butcher particles
+# - "VILLAGER_WORK_LEATHERWORKER" - Leatherworker particles
+# - "VILLAGER_WORK_MASON" - Mason particles
+# - "VILLAGER_WORK_SHEPHERD" - Shepherd particles
+# - "VILLAGER_WORK_FISHERMAN" - Fisherman particles
+# - "VILLAGER_WORK_FLETCHER" - Fletcher particles
+
+# ==========================================
+# PREDEFINED EFFECT COMBINATIONS
+# ==========================================
+# You can also use these predefined combinations:
+# (These are handled by EffectsManager.java)
+#
+# Magic Effect:
+# sound: "ENTITY_ENDERMAN_TELEPORT"
+# particles-success: "PORTAL"
+#
+# Villager Happy:
+# sound: "ENTITY_VILLAGER_YES"
+# particles-success: "VILLAGER_HAPPY"
+#
+# Villager Angry:
+# sound: "ENTITY_VILLAGER_NO"
+# particles-success: "VILLAGER_ANGRY"
+#
+# Witch Effect:
+# sound: "ENTITY_WITCH_AMBIENT"
+# particles-success: "WITCH"
+#
+# Slime Effect:
+# sound: "ENTITY_SLIME_JUMP"
+# particles-success: "SLIME"
+#
+# Hearts Effect:
+# sound: "ENTITY_PLAYER_LEVELUP"
+# particles-success: "HEART"
+#
+# Flame Effect:
+# sound: "BLOCK_FIRE_AMBIENT"
+# particles-success: "FLAME"
+#
+# Explosion Effect:
+# sound: "ENTITY_GENERIC_EXPLODE"
+# particles-success: "EXPLOSION_LARGE"
+#
+# Lightning Effect:
+# sound: "ENTITY_LIGHTNING_BOLT_THUNDER"
+# particles-success: "ELECTRIC_SPARK"
+#
+# Water Effect:
+# sound: "BLOCK_WATER_AMBIENT"
+# particles-success: "WATER_SPLASH"
+#
+# Ice Effect:
+# sound: "BLOCK_GLASS_BREAK"
+# particles-success: "SNOWFLAKE"
+#
+# Poison Effect:
+# sound: "ENTITY_SPIDER_AMBIENT"
+# particles-success: "SPELL_MOB"
+#
+# Heal Effect:
+# sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+# particles-success: "HEART"
+#
+# Denied Effect:
+# sound: "ENTITY_VILLAGER_NO"
+# particles-success: "VILLAGER_ANGRY"
+#
+# Cooldown Effect:
+# sound: "BLOCK_NOTE_BLOCK_BASS"
+# particles-success: "SMOKE_NORMAL"
+
+# ==========================================
+# EXAMPLE ITEM CONFIGURATIONS
+# ==========================================
+
+# Healing Item:
+# activators:
+#   example1:
+#     option: ALL_CLICK
+#     sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+#     particles-success: "HEART"
+#     commands:
+#       - "heal %player_name%"
+#     messages:
+#       denied_sound: "ENTITY_VILLAGER_NO"
+#       particles-denied: "VILLAGER_ANGRY"
+#       when-using: "You feel healed!"
+
+# Magic Item:
+# activators:
+#   my_activator:
+#     option: RIGHT_CLICK
+#     sound: "ENTITY_ENDERMAN_TELEPORT"
+#     particles-success: "PORTAL"
+#     commands:
+#       - "effect give %player_name% minecraft:levitation 5 1"
+#     messages:
+#       denied_sound: "ENTITY_VILLAGER_NO"
+#       particles-denied: "SMOKE_LARGE"
+#       when-using: "You feel magical!"
+
+# Combat Item:
+# activators:
+#   example2:
+#     option: LEFT_CLICK
+#     sound: "ENTITY_IRON_GOLEM_ATTACK"
+#     particles-success: "CRIT"
+#     commands:
+#       - "effect give %player_name% minecraft:strength 30 1"
+#     messages:
+#       denied_sound: "ENTITY_VILLAGER_NO"
+#       particles-denied: "EXPLOSION_NORMAL"
+#       when-using: "You feel stronger!"

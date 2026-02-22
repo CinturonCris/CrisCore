@@ -1,0 +1,45 @@
+# This is the main shop file, you can use it to create a shop with multiple pages.
+# You can use the "PAGE" action to go to specific shop, using .yml file name.
+# You can use the "CLOSE" action to close the shop.
+
+title: "&8Heart Shop - Page 1"
+gui:
+  size: 27
+  background:
+    material: "BLACK_STAINED_GLASS_PANE"
+    decoration-range: "all"
+global-lore:
+  - ""
+  - "&7&r-----------------------------"
+  - "&7Price: &6${price}"
+  - "&aClick to buy"
+items:
+  heart1:
+    slot: 13
+    item-id: heart_1
+    # material: STONE # you can use normal items from minecraft
+    price: 250
+  heart2:
+    slot: 11
+    item-id: heart_2
+    price: 450
+  heart3:
+    slot: 15
+    item-id: heart_3
+    price: 750
+  to_page_2:
+    slot: 26
+    sound: "UI_BUTTON_CLICK"
+    material: ARROW
+    name: "&e&lNext Page"
+    lore:
+      - "&7Go to page 2"
+    action: "PAGE,shop_page_2" #you can use "PAGE" to go to specific shop, using .yml file name
+  close_button:
+    slot: 22
+    sound: "UI_BUTTON_CLICK"
+    material: BARRIER
+    name: "&c&lClose Shop"
+    lore:
+      - "&7Click to close this shop"
+    action: "CLOSE"

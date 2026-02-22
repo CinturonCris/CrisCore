@@ -1,0 +1,55 @@
+name: "&8&lShadow Scroll"
+lore:
+  - "&7Use to gain &8&lShadow Arts &7for 2 minutes."
+  - ""
+  - "&eDrop item to activate"
+material: PAPER
+custom-model-data: 1301
+glow: true
+consume-use: true
+cooldown: 120
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_ENCHANTS
+disable_drop: false
+cancel_place: false
+need-to-activate:
+  requirement1:
+    conditions:
+      - IS_INVISIBLE
+    messages:
+      - "&cYou must be &fInvisible &cto use this scroll."
+activators:
+  my_activator:
+    option: DROP_ACTIVATE
+    sound: "ENTITY_ENDERMAN_TELEPORT"
+    particles-success: "SPELL_WITCH"
+    execute-as: CONSOLE
+    messages:
+      when-using: "&7You channel the &8&lShadows&7..."
+      on-cooldown: "&cYou must wait &f{cooldown} &cbefore using this again."
+      denied_sound: "ENTITY_VILLAGER_NO"
+      particles-denied: "SMOKE_NORMAL"
+    commands:
+      - "effect give %player_name% minecraft:speed 45 1 true"
+      - "effect give %player_name% minecraft:night_vision 60 0 true"      
+    extras-success:
+      title:
+        message: "&8&lShadow Arts"
+        fade-in: 5
+        stay: 40
+        fade-out: 10
+      subtitle:
+        message: "&7Empowered while unseen"
+      actionbar:
+        message: "&8Silent power flows through you"
+    extras-denied:
+      title:
+        message: "&c&lRequirement missing"
+        fade-in: 5
+        stay: 40
+        fade-out: 10
+      subtitle:
+        message: "&7You must be invisible to use this"
+      actionbar:
+        message: "&cBecome invisible first"

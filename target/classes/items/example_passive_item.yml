@@ -1,0 +1,34 @@
+# Example item with passive actions
+# This item demonstrates passive actions
+
+name: "&6&lDivine Ring of Power"
+material: GOLD_INGOT
+lore:
+  - "&7A legendary ring imbued with"
+  - "&7divine power that enhances"
+  - "&7the wielder's abilities."
+  - ""
+  - "&7Simply holding this ring grants"
+  - "&7incredible strength and vitality."
+  - ""
+  - "&7Passive Effects:"
+  - "&a+ 5 Attack Damage"
+  - "&a+ 4 Hearts"
+  - "&a+ 20% Movement Speed"
+  - "&a+ 3 Armor"
+  - "&a+ 1 Regeneration"
+glow: true
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_ENCHANTS
+# Passive actions - apply automatically when item is in inventory
+passive-actions:
+  when: INVENTORY  # Options: INVENTORY, HAND, OFF_HAND, ALL_HANDS, HEAD, CHESTPLATE, LEGGINGS, BOOTS
+  your_passive0: # can be any name
+    - INCREASE_STRENGTH,5
+    - INCREASE_HEARTS,4
+    - BOOST_SPEED,1.2
+  example1: # can create multiple passive actions
+    - INCREASE_ARMOR,3
+    - REGENERATION,1
+    

@@ -1,0 +1,35 @@
+enabled: false
+duration: 420
+
+messages:
+  start:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&8&lVOID STORM APPROACHES!"
+    - "&7The void reaches out to claim the weak..."
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  end:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&7The storm subsides..."
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  interval: []
+  interval-seconds: 0
+
+valid-worlds: []
+
+commands:
+  start:
+    - "gamerule keepInventory false"
+  end:
+    - "gamerule keepInventory true"
+
+effects:
+  particle: "PORTAL"
+  sound: "ENTITY_ENDERMAN_SCREAM"
+
+multipliers:
+  lifesteal: 1.5
+  mob-drops: 1.0
+  player-kill-drops: 0.0
+  mob-health: 1.0
+  mob-damage: 1.0
+

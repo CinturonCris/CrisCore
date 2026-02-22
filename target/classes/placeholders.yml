@@ -1,0 +1,19 @@
+# this is for the PlaceholdersAPI
+hearts:
+  formatted: "&c%hearts% ❤"
+
+cooldown:
+  format: "%hours%h:%minutes%m:%seconds%s"
+
+# Additional placeholder formats
+time:
+  format: "%hours%h:%minutes%m:%seconds%s"
+  
+balance:
+  formatted: "&6%amount% ⛁"
+  
+stats:
+  kd_ratio: "&7K/D: &f%ratio%"
+  total_hearts: "&7Total Hearts: &c%hearts%"
+
+

@@ -1,0 +1,12 @@
+name: "&6&lResurrection Scroll"
+material: head-ewogICJ0aW1lc3RhbXAiIDogMTc0MzkwMDM1Mjk4MiwKICAicHJvZmlsZUlkIiA6ICIyYWMwZWQ0MDgwNDY0MThiOTdmZDRkM2MyMWNlMDIyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJLaWxsZXJXaGFsZUsxMDQ1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg2MGJkNGU4OGMxNDQyNDcxNzI0NzJiY2JlNjQ3YThiMGI3ZWY3NDI5MmE0Y2YzNzhjNjZiNDMzNTVkMjNlYTUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+lore:
+  - "&7A powerful scroll that can bring"
+  - "&7players back from the dead!"
+  - "&7"
+  - "&eRight-click on a dead player"
+  - "&eand hold for 12 seconds to revive them."
+  - "&7"
+  - "&c⚠ &7You must stay still while reviving!"
+cancel_place: true
+first-join: true

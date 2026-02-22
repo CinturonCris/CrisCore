@@ -1,0 +1,44 @@
+delivery: "inventory"  # "inventory" or "natural" for the drops.
+
+# Chance: 0.5 = 0.5%, 100 = 100% (use integers for whole percentages)
+mobs:
+  ZOMBIE:
+    heart_common:
+      item-id: "heart_1" #item id of the item to drop from "items/".
+      chance: 100 # 100% chance (always drops)
+      message: "&aYou found a &cHeart I &afrom a &2Zombie&7!"
+  SKELETON:
+    heart_uncommon:
+      item-id: "heart_2"
+      chance: 0.5
+      message: "&aYou obtained &cHeart II &afrom a &fSkeleton&7!"
+  WITHER_SKELETON:
+    heart_rare:
+      item-id: "heart_3"
+      chance: 0.2
+      message: "&6Rare drop: &cHeart III &6from &8Wither Skeleton&7!"
+    scroll_1:
+      item-id: "scroll_strength"
+      chance: 90
+      message: "&6Rare drop: &cHeart III &6from &8Wither Skeleton&7!"
+  CREEPER:
+    # Example: Normal item drop (not custom item)
+    # You can use either "item-id:" for custom items or "material:" for normal items
+    grass_drop:
+      material: GRASS_BLOCK # Normal item drop (vanilla item)
+      chance: 50 # 50% chance
+      message: "&aYou found &2Grass &afrom a &2Creeper&7!"
+
+# Custom drops when a player kills another player (PvP)
+# Items drop on the ground where the victim died
+
+player-kills:
+  heart_common:
+    item-id: "heart_1" #item id of the item to drop from "items/"
+    chance: 100
+    message: "&c&l✟ &7A &cHeart I &7dropped from &c{victim}&7's corpse!"
+  heart_uncommon:
+    item-id: "heart_2"
+    chance: 0.5 # 0.5% chance (less than 1%)
+    message: "&e&l✟ &7A &cHeart II &7dropped from &c{victim}&7's corpse!"
+

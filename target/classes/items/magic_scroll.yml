@@ -1,0 +1,49 @@
+id: magic_scroll
+name: "&6&lMagic Scroll &7of &d&lPower"
+material: PAPER
+custom-model-data: 12345
+lore:
+  - "&7A mystical scroll imbued with"
+  - "&7ancient magical energies."
+  - ""
+  - "&e&lFeatures Demonstrated:"
+  - "&7• Custom Model Data: &f12345"
+  - "&7• Max Stack: &f1"
+  - "&7• Title & Subtitle Messages"
+  - "&7• ActionBar Messages"
+  - "&7• Custom Sound Effects"
+  - "&7• Particle Effects"
+  - ""
+  - "&a&lRight-click to activate!"
+glow: true
+unbreakable: true
+consume-use: true
+need-permission: false
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_DESTROYS
+  - HIDE_DYE
+  - HIDE_ENCHANTS
+  - HIDE_PLACED_ON
+  - HIDE_POTION_EFFECTS
+  - HIDE_UNBREAKABLE
+disable-world: []
+cancel_place: true
+disable_drop: false
+cooldown: 5
+activators:
+  right_click:
+    option: RIGHT_CLICK
+    commands:
+      - "give %player_name% minecraft:experience_bottle 50"
+      - "xp add %player_name% 50 points"
+      - "effect give %player_name% speed 30 1 true"
+      - "effect give %player_name% jump_boost 30 1 true"
+    
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    particles-success: "TOTEM:0.5:10"
+    particles-denied: "SMOKE_NORMAL:0.3:5"
+    messages:
+      on-cooldown: "&cThis scroll is still recharging! &7({cooldown})" #PlaceholderAPI support, example: %criscore_cooldown_magic-scroll%
+      when-using: "&a&lYou activate the Magic Scroll!"
+      denied_sound: "ENTITY_VILLAGER_NO"

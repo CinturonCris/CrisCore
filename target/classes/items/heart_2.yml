@@ -1,0 +1,31 @@
+name: "&cHeart &4II"
+material: RED_DYE
+lore:
+  - "&7Consume to gain &c❤ 2&7."
+  - "&7"
+  - "&eSecond click to activate"
+  - "&7★★☆☆☆"
+glow: true
+unbreakable: false
+consume-use: true
+first-join: false
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_ENCHANTS
+cooldown: 100
+cancel_place: true
+activators:
+  example1:
+    option: ALL_CLICK
+    sound: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    particles-success: "VILLAGER_HAPPY"
+    execute-as: CONSOLE
+    commands:
+      - "criscoreadmin add healt %player_name% 2"
+    messages:
+      on-cooldown: "&cThis item is on cooldown &c{cooldown}&c!" #PlaceholderAPI support, example: %criscore_cooldown_heart-2%
+      denied_sound: "ENTITY_VILLAGER_NO"
+      particles-denied: "SMOKE_NORMAL"
+      when-using: "&aYou consumed &cHeart II &aand received 2 hearts!"
+
+

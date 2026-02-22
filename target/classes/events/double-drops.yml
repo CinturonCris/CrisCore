@@ -1,0 +1,26 @@
+enabled: false
+duration: 1200
+
+messages:
+  start:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&6&lDOUBLE DROPS EVENT!"
+    - "&7All drops from mobs and players are &edoubled&7!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  end:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&7Double Drops Event has ended!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  interval:
+    - "&6&lDouble Drops &7active for another &e%time_left%&7!"
+  interval-seconds: 180
+
+valid-worlds: []
+
+multipliers:
+  lifesteal: 1.0
+  mob-drops: 2.0
+  player-kill-drops: 2.0
+  mob-health: 1.0
+  mob-damage: 1.0
+

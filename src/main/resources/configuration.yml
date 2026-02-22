@@ -1,0 +1,101 @@
+settings:
+  default-hearts: 20 #default hearts a player has the first time they join
+  prefix: "&8[&cCrisStealCore&8]&7 "
+  language: "EN-lang.yml"
+  economy:
+    use-vault: false #disable to not use vault
+    use-coins: true #custom coins of CrisStealCore
+  hearts:
+    max: 50            # -1 to disable limit
+    clamp-non-admin: true  # Clamp normal gains to max, admin add bypasses
+
+  lives:
+    enabled: true #disable to not use lives system
+    max-deaths: 3      # deaths before ban
+    reset-hearts-on-ban: true #disable to not reset hearts on ban
+    ban:
+      use-command: true #disable to not use a command to ban players
+      command: "ban {PLAYER} {TIME} CrisSteal elimination"
+      duration-minutes: -1  # -1 permanent, 0 no ban, >0 minutes when using internal ban
+      kickMessage:
+        - ''
+        - '&c&lCrisLifesteal'
+        - ''
+        - '&fYou have been eliminated!'
+        - '&cLost all your hearts &4❤︎'
+        - ''
+      joinBannedMessage:
+        - ''
+        - '&c&lCrisLifesteal'
+        - ''
+        - '&fYou have been eliminated!'
+        - '&7Your ban will expire in &c{TIME}&7!'
+        - ''
+      
+lifesteal: 
+  steal-on-kill: 2 #amount of hearts to steal on kill
+  lose-on-death: 0 #amount of hearts to lose on death
+  min-hearts: 1 #minimum hearts a player can have
+  ban-at-hearts: 0 #hearts at which players are banned
+  disabled-worlds: ["example_world", "example_world_2"] #disable in specific worlds
+  enable-ban: true #disable to not ban players
+
+
+on-player-death:
+  enabled: true #disable to not show any effects
+  particles-effect: "WITCH"
+  disabled-worlds: ["example_world", "example_world_2"] #disable in specific worlds
+  execute-commands: 
+  - criscoreadmin add healt %player_name% 1
+  messages:
+    enabled: true #disable to not show any messages 
+    on-death: 
+    - "&c❤︎ &aYou gained 1 heart on death!"
+  title:
+    message: "&c&lYou died!"
+    fade-in: 10
+    stay: 60
+    fade-out: 20
+  subtitle:
+    message: "&7Be careful next time..."
+  actionbar:
+    message: "&eLost items? Check your grave!"
+
+anti-exploit:
+  enabled: true #disable to not use anti-exploit system
+  block-same-ip: true #disable to not block same ip kills
+  repeat-kill-window-seconds: 120 #time in seconds to prevent same ip kills
+  prevent-drops-on-exploit: true #disable to not prevent drops from custom-drops.yml
+  warn-message-withSameIp: "&c{player} &eentered with the same IP address as &4{player-other}&e!" #message to warn admins when same IP detected
+  admin-bypass:
+    enabled: true #disable to not bypass anti-exploit for admins
+    permission: "cris.core.bypass" #permission to bypass anti-exploit
+
+withdraw: #for command /withdrawheart <amount>
+  heart-item-id: "heart_1" #item id of the heart item from "items/"
+redeem:  
+  heart-item-id: "heart_1" #item id of the redeem heart item from "items/"
+
+messages:
+  enable-death-messages: true #disable to not show any death messages
+  enable-custom-death-messages: true #disable to not use custom death messages from deaths-messages.yml
+  enable-welcome: true #disable to not show any welcome messages
+  first-join: |
+    &8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    &c&lWelcome to Lifesteal SMP!
+    &7Your journey begins with &c20 hearts&7.
+    &7Fight to survive and steal hearts from others!
+    &8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  first-join-broadcast: "&a&l+ &f{player} &7joined the Lifesteal SMP for the first time!"
+  welcome-back: |
+    &8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    &c&lWelcome back to Lifesteal SMP!
+    &7You currently have &c{hearts} hearts&7.
+    &7Good luck in your battles!
+    &8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+chat:
+  enabled: true #disable to not use custom chat features (format, hover, /msg, /tell) from chat.yml
+
+resurrection:
+  enabled: true #enable/disable resurrection system (configured in resurrection-logic.yml)

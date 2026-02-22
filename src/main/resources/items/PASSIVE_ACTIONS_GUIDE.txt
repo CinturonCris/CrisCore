@@ -1,0 +1,233 @@
+==================================================
+CRISSTEALCORE - HOW TO CONFIGURE PASSIVE ACTIONS
+==================================================
+
+"Passive Actions" are effects that are automatically applied to players when they have certain items in their inventory or hands, without needing to click or interact with them.
+
+==========================================
+BASIC CONFIGURATION
+==========================================
+
+passive-actions:
+  when: INVENTORY  # When the effect activates
+                  # Options: INVENTORY, HAND, OFF_HAND, ALL_HANDS, HEAD, CHESTPLATE, LEGGINGS, BOOTS  
+  
+  passive_name:
+    - EFFECT_TYPE,value
+    - EFFECT_TYPE2,value2
+  
+  another_passive:
+    - EFFECT_TYPE,value
+
+==========================================
+"when" OPTIONS
+==========================================
+
+- INVENTORY: Item must be in inventory (any slot)
+- HAND: Item must be in main hand
+- OFF_HAND: Item must be in off hand
+- ALL_HANDS: Item can be in either hand
+- HEAD: Item must be worn as helmet
+- CHESTPLATE: Item must be worn as chestplate
+- LEGGINGS: Item must be worn as leggings
+- BOOTS: Item must be worn as boots
+
+==========================================
+AVAILABLE EFFECT TYPES
+==========================================
+
+1. INCREASE_STRENGTH,value
+   - Increases attack damage
+   - Value: amount of additional damage (e.g.: 5.0 = +5 damage)
+   
+2. INCREASE_HEARTS,value
+   - Increases maximum hearts
+   - Value: number of hearts (e.g.: 4 = +4 hearts)
+   
+3. BOOST_SPEED,value
+   - Increases movement speed
+   - Value: multiplier (e.g.: 1.5 = 50% faster, 2.0 = 100% faster)
+   
+4. INCREASE_ATTACK_DAMAGE,value
+   - Same as INCREASE_STRENGTH
+   - Value: amount of additional damage
+   
+5. INCREASE_ARMOR,value
+   - Increases armor
+   - Value: number of armor points
+   
+6. INCREASE_LUCK,value
+   - Increases luck
+   - Value: amount of luck
+   
+7. REGENERATION,level
+   - Continuous regeneration effect
+   - Level: effect level (1-255)
+   
+8. FIRE_RESISTANCE,level
+   - Fire immunity
+   - Level: effect level (1-255)
+   
+9. WATER_BREATHING,level
+   - Underwater breathing
+   - Level: effect level (1-255)
+   
+10. NIGHT_VISION,level
+    - Night vision
+    - Level: effect level (1-255)
+    
+11. JUMP_BOOST,level
+    - Improved jumping
+    - Level: effect level (1-255)
+    
+12. HASTE,level
+    - Haste (mine faster)
+    - Level: effect level (1-255)
+    
+13. RESISTANCE,level
+    - Damage resistance
+    - Level: effect level (1-255)
+
+==========================================
+CONFIGURATION EXAMPLES
+==========================================
+
+EXAMPLE 1: Item that gives strength and hearts when in inventory
+
+name: "Ring of Power"
+material: GOLDEN_APPLE
+lore:
+  - "&6A powerful ring"
+
+passive-actions:
+  when: INVENTORY
+  ring_power:
+    - INCREASE_STRENGTH,5
+    - INCREASE_HEARTS,4
+
+---
+
+EXAMPLE 2: Item that gives speed when held in hand
+
+name: "Speed Boots"
+material: LEATHER_BOOTS
+lore:
+  - "&bThese boots make you faster"
+
+passive-actions:
+  when: BOOTS
+  speed_boost:
+    - BOOST_SPEED,1.5
+
+---
+
+EXAMPLE 3: Item with multiple passives and effects
+
+name: "Divine Amulet"
+material: NETHER_STAR
+lore:
+  - "&dA legendary amulet"
+
+passive-actions:
+  when: ALL_HANDS
+  divine_power:
+    - INCREASE_STRENGTH,10
+    - INCREASE_HEARTS,8
+    - BOOST_SPEED,1.3
+  divine_protection:
+    - INCREASE_ARMOR,5
+    - REGENERATION,2
+    - FIRE_RESISTANCE,1
+
+---
+
+EXAMPLE 4: Item that gives multiple potion effects
+
+name: "Mystic Pendant"
+material: ENCHANTED_BOOK
+lore:
+  - "&5Mystical powers flow through this"
+
+passive-actions:
+  when: INVENTORY
+  mystic_effects:
+    - NIGHT_VISION,1
+    - WATER_BREATHING,1
+    - JUMP_BOOST,2
+    - HASTE,1
+
+---
+
+EXAMPLE 5: Armor item with passive effects
+
+name: "Divine Helmet"
+material: DIAMOND_HELMET
+lore:
+  - "&dA powerful helmet"
+
+passive-actions:
+  when: CHESTPLATE
+  helmet_power:
+    - INCREASE_ARMOR,5
+    - NIGHT_VISION,1
+    - RESISTANCE,1
+
+---
+
+EXAMPLE 6: Boots with speed boost
+
+name: "Speed Boots"
+material: LEATHER_BOOTS
+lore:
+  - "&bThese boots make you faster"
+
+passive-actions:
+  when: BOOTS
+  speed_boost:
+    - BOOST_SPEED,1.5
+    - JUMP_BOOST,2
+
+==========================================
+IMPORTANT NOTES
+==========================================
+
+1. Effects are automatically applied when the item is in the correct location
+2. Effects are automatically removed when the item is removed
+3. If you have multiple items with passive-actions, they all apply simultaneously
+4. For items with "INVENTORY", you only need to have one in the inventory (doesn't matter how many)
+5. The item description is automatically updated showing all passive effects
+6. INCREASE_HEARTS values are cumulative with other items
+7. BOOST_SPEED values are multipliers (1.5 = 50% faster)
+
+==========================================
+VALUE FORMAT
+==========================================
+
+- Damage/Armor/Luck: Use decimal numbers if needed
+  Example: INCREASE_STRENGTH,5.5
+  
+- Hearts: Use whole numbers
+  Example: INCREASE_HEARTS,4
+  
+- Speed: Use decimals (1.0 = normal, 1.5 = 50% faster)
+  Example: BOOST_SPEED,1.5
+  
+- Potion effects: Use whole numbers from 1 to 255
+  Example: REGENERATION,2
+
+==========================================
+TROUBLESHOOTING
+==========================================
+
+If an effect doesn't apply:
+1. Verify the format is correct (TYPE,value with no spaces after comma)
+2. Verify "when" is written correctly
+3. Verify the item has the correct ID in the filename
+4. Restart the server or reload items with /criscoreadmin reload
+
+If effects accumulate incorrectly:
+- Effects from different items are added together
+- If you have two items with INCREASE_STRENGTH,5, you'll get +10 total
+- Hearts accumulate correctly with the plugin's hearts system
+
+==========================================

@@ -1,0 +1,24 @@
+# Custom command for open the spesific shop yml file.
+shop-commands:
+  shop: # the yml file name
+    command: /heart shop # command to open the shop
+    permission: criscore.heartshop # permission to open the shop
+    aliases: [hrt] # aliases to open the shop
+  shop_page_2:
+    command: /heart shop 2
+    aliases: [heart2]
+  items-shop:
+    command: /shop items
+    aliases: [items]
+  vanilla_farm:
+    command: /shop farm
+    aliases: [farm, seeds]
+
+disable-world: [example_world, example_world_2] # disable in specific worlds
+
+not-enough: "ENTITY_VILLAGER_NO" # sound to play when the player doesn't have enough money
+purchased: "ENTITY_PLAYER_LEVELUP" # sound to play when the player purchases an item
+
+# Price display format (only used for Vault economy, Coins uses coins.yml format)
+# Format string using Java DecimalFormat syntax, e.g.: "%,.0f" for "1,000" or "%.2f" for "1000.00"
+price-format: "%,.0f"

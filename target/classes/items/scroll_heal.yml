@@ -1,0 +1,26 @@
+name: "&dScroll of Healing"
+material: PAPER
+lore:
+  - "&7Use to fully restore your health."
+glow: true
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_ENCHANTS
+consume-use: true
+cooldown: 200
+cancel_place: false
+activators:
+  activator0:
+    option: RIGHT_CLICK
+    sound: "ENTITY_WITCH_AMBIENT"
+    particles-success: "SPELL_WITCH"
+    execute-as: CONSOLE
+    commands:
+      - "effect give %player_name% minecraft:instant_health 1 4 true"
+    messages:
+      on-cooldown: "&cThis item is on cooldown &c{cooldown}&c!" 
+      denied_sound: "ENTITY_VILLAGER_NO"
+      particles-denied: "SMOKE_LARGE"
+      when-using: "&aYou feel rejuvenated!"
+
+

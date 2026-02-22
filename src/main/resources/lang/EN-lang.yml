@@ -1,0 +1,65 @@
+# if you want deactivate a specific message, just leave the message empty ""
+general:
+  no-permission: "&cYou don't have permission."
+  only-players: "&cOnly players can use this."
+  players-only: "&cOnly players can use this."
+  player-offline: "&cPlayer is offline."
+  reloaded: "&aConfiguration reloaded."
+  saved: "&aData saved."
+  heart-limit-reached: "&cOops! You've reached the &4{heart-limit} &climit!"
+
+usage:
+  transfer: "&cUsage: /criscoreadmin transfer <player> <amount>"
+  withdrawheart: "&7Usage: /withdrawheart <amount>"
+  redeemheart: "&7Usage: /redeemheart"
+
+hearts:
+  you-have: "&c❤ &7You have &c%amount% &7hearts."
+
+shop:
+  not-enough: "&cYou don't have enough money."
+  purchased: "&aPurchased &f%item% &afor &6$%price%"
+  disabled-world: "&cYou cannot open the shop in this world."
+  
+coins:
+  disabled: "&cCoins system is disabled."
+  balance-header: "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  balance-title: "&6&l%currency% &7Balance"
+  balance-amount: "&7Your balance: &6%symbol% %amount%"
+  balance-footer: "&7Use &f/heart shop &7to spend your coins!"
+  balance-separator: "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+
+admin:
+  set: "&aSet hearts for &f%player% &8» &c%amount%"
+  add: "&aAdded &c%amount% &aheart(s) to &f%player%"
+  remove: "&aRemoved &c%amount% &aheart(s) from &f%player%"
+  give: "&aGave &f%amount%x &c%item% &ato &f%player%"
+  transfer-sent: "&aTransferred &c%amount% &aheart(s) to &f%player%"
+  transfer-received: "&aYou received &c%amount% &aheart(s) from &f%player%"
+  unbanned: "&aUnbanned &f%player%"
+  killed: "&cKilled &f%player%"
+  reset: "&aReset stats and hearts for &f%player%"
+  list-header: "&7Custom items: &f%items%"
+  bancheck-header: "&7Banned players: &f%list%"
+  reviveall: "&aUnbanned &f%count% &aplayer(s)."
+
+transfer:
+  not-enough-hearts: "&cNot enough hearts."
+
+withdraw:
+  not-enough-hearts: "&cNot enough hearts."
+  success: "&aWithdrew &c%amount% &aheart(s)."
+
+redeem:
+  no-item: "&cYou don't have a redeemable heart in your inventory."
+  success: "&aRedeemed &c%amount% &aheart(s)."
+
+stats:
+  header: "&8[&cCrisSMPCore&8] &7Stats:" 
+  hearts: "&7Hearts: &c%amount%"
+  kills: "&7Kills: &f%amount%"
+  deaths: "&7Deaths: &f%amount%"
+  stolen: "&7Hearts Stolen: &c%amount%"
+  lost: "&7Hearts Lost: &c%amount%"
+
+

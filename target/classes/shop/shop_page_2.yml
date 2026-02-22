@@ -1,0 +1,53 @@
+title: "&8Heart Shop - Page 2"
+gui:
+  size: 27
+  background:
+    material: "BLACK_STAINED_GLASS_PANE"
+    decoration-range: "all"
+global-lore:
+  - ""
+  - "&7&r-----------------------------"
+  - "&7Price: &6${price}"
+  - "&aClick to buy"
+items:
+  apple_example:
+    slot: 11
+    material: APPLE
+    name: "&c&lRed Apple"
+    lore:
+      - "&7An example vanilla item"
+      - "&7Buys &e4x &7per click"    
+    price: 100
+    stack-size: 4 # stack size display in shop
+    quantity-buy: 4 # quantity buy per click
+    glow: true # glow effect
+    Hiders: # item flags
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+      - HIDE_DYE
+      - HIDE_COLOR
+      - HIDE_POTION_EFFECT
+  scroll_heal:
+    slot: 13
+    item-id: scroll_heal
+    price: 300
+  scroll_strength:
+    slot: 15
+    item-id: scroll_strength
+    price: 500
+  back_to_main:
+    slot: 18
+    material: ARROW
+    name: "&e&lPrevious Page"
+    lore:
+      - "&7Back to main shop"
+    action: "PAGE,shop"
+  close_button:
+    sound: "ENTITY_VILLAGER_NO"
+    slot: 22
+    material: BARRIER
+    name: "&c&lClose Shop"
+    lore:
+      - "&7Click to close this shop"
+    action: "CLOSE"
+

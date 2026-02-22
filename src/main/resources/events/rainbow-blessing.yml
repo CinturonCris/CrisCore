@@ -1,0 +1,37 @@
+enabled: false
+duration: 1800
+
+messages:
+  start:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&d&l✨ RAINBOW BLESSING ✨"
+    - "&7A magical blessing has been bestowed upon all players!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  end:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&7The blessing fades away..."
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  interval:
+    - "&d&l✨ Blessing &7active for &f%time_left%&7!"
+  interval-seconds: 300
+
+valid-worlds: []
+
+commands:
+  start:
+    - "effect give @a minecraft:luck 1800 1"
+    - "effect give @a minecraft:saturation 1800 1"
+  end:
+    - "effect clear @a minecraft:luck"
+
+effects:
+  particle: "VILLAGER_HAPPY"
+  sound: "BLOCK_ENCHANTMENT_TABLE_USE"
+
+multipliers:
+  lifesteal: 1.0
+  mob-drops: 1.5
+  player-kill-drops: 1.5
+  mob-health: 1.0
+  mob-damage: 1.0
+

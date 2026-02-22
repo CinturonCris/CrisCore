@@ -1,0 +1,193 @@
+# Resurrection System Configuration
+# ===================================
+
+# Enable/disable the resurrection system
+enabled: true
+
+# Item ID from "items/" folder that players need to revive others
+revive-item-id: "item-resurrection" # this is item-resurrection.yml
+
+click-action: "ALL_CLICK" # ALL_CLICK, LEFT_CLICK, RIGHT_CLICK, SHIFT_LEFT_CLICK, SHIFT_RIGHT_CLICK
+
+# Time in seconds for the resurrection process (player must hold right-click)
+resurrection-time: 12
+
+# Cancel resurrection if the reviver moves (moves more than 0.5 blocks)
+cancel-on-move: true
+
+# Time in seconds before the dead player permanently dies (0 to disable)
+death-timeout: 60
+
+# Cooldown in seconds before the resurrection item can be used again (0 to disable)
+cooldown: 0
+
+# Consume the item when resurrection is successful (true/false)
+consume-on-use: true
+
+# Maximum range in blocks to detect dead players (player must be within this range and looking at them)
+revive-range: 1.5
+
+on-bleeding:
+  message: "&4{player} &cis bleeding..."
+
+# Messages and display during resurrection countdown
+countdown:
+  # Actionbar message shown during countdown
+  # Placeholders: {time} (seconds remaining), {victim} (dead player name)
+  actionbar: "&e&lResurrecting {victim}... &7{time}s remaining"
+  
+  # Title shown during countdown
+  title:
+    message: "&a&lRESURRECTING..."
+    fade-in: 5
+    stay: 10
+    fade-out: 5
+  
+  # Subtitle shown during countdown
+  subtitle:
+    message: "&7Hold still! &e{time}s"
+  
+  # Message when resurrection is completed
+  success:
+    title: "&a&lRESURRECTED!"
+    subtitle: "&7{victim} has been brought back to life!"
+    actionbar: "&aSuccessfully resurrected {victim}!"
+  
+  # Message when resurrection is cancelled (moved)
+  cancelled:
+    title: "&c&lCANCELLED"
+    subtitle: "&7You moved! Resurrection cancelled."
+    actionbar: "&cResurrection cancelled - don't move!"
+
+# Messages for the dead player waiting to be revived
+dead-player:
+  # Time remaining before permanent death
+  # Placeholders: {time} (seconds remaining), {reviver} (player trying to revive, if any)
+  countdown:
+    actionbar: "&c&lWaiting for revival... &7{time}s until permanent death"
+    title:
+      message: "&c&lYOU ARE DEAD"
+      fade-in: 10
+      stay: 40
+      fade-out: 10
+    subtitle:
+      message: "&7Someone can revive you with a resurrection item! &e{time}s"
+  
+  # When someone starts reviving
+  being-revived:
+    actionbar: "&a&l{reviver} &7is resurrecting you! &e{time}s"
+    title:
+      message: "&a&lBEING RESURRECTED"
+      fade-in: 5
+      stay: 10
+      fade-out: 5
+    subtitle:
+      message: "&7{reviver} is bringing you back to life!"
+  
+  # When successfully revived
+  revived:
+    title: "&a&lYOU WERE RESURRECTED!"
+    subtitle: "&7{reviver} brought you back to life!"
+    actionbar: "&aWelcome back to life!"
+  
+  # When time runs out
+  permanent-death:
+    title: "&c&lPERMANENT DEATH"
+    subtitle: "&7Your time ran out..."
+    actionbar: "&cYou have permanently died."
+
+# Messages for the reviver
+reviver:
+  # When starting to revive
+  started:
+    actionbar: "&eHold right-click to resurrect {victim}! &7{time}s"
+  
+  # Effects when starting resurrection
+  start:
+    sound: "BLOCK_NOTE_BLOCK_PLING" # Sound to play when starting
+    particles: "SPELL_WITCH" # Particles to show when starting
+    title: "&e&lRESURRECTING..." # Title shown when starting
+    subtitle: "&7Hold still! &e{time}s" # Subtitle shown when starting
+    title:
+      fade-in: 5
+      stay: 20
+      fade-out: 5
+  
+  # When resurrection is successful
+  success:
+    title: "&a&lSUCCESS"
+    subtitle: "&7You resurrected {victim}!"
+    actionbar: "&aYou successfully resurrected {victim}!"
+    sound: "ENTITY_PLAYER_LEVELUP" # Sound to play on success
+    particles: "TOTEM" # Particles to show on success
+    title:
+      fade-in: 10
+      stay: 40
+      fade-out: 10
+  
+  # When cancelled (moved)
+  cancelled:
+    actionbar: "&cYou moved! Resurrection cancelled."
+  
+  # Cooldown messages
+  cooldown-message: "&cYou must wait &e{time}s &cbefore using this again!"
+  cooldown:
+    sound: "ENTITY_VILLAGER_NO" # Sound when on cooldown
+    particles: "SMOKE_NORMAL" # Particles when on cooldown
+    title: "&c&lON COOLDOWN" # Title when on cooldown
+    subtitle: "&7Wait &e{time}s &7more!" # Subtitle when on cooldown
+    title:
+      fade-in: 5
+      stay: 20
+      fade-out: 5
+  
+  # When no target found
+  no-target-message: "&cNo dead player found nearby! Stand within &e{range} &cblocks and look at them."
+  
+  # When someone else is already reviving
+  already-reviving-message: "&cSomeone is already reviving this player!"
+
+# Disabled worlds (resurrection won't work in these worlds)
+disabled-worlds: []
+
+# Corpse appearance configuration
+corpse:
+  # Hologram (text above the corpse)
+  # To edit the hologram and head height, only configure one if you have "separate: false" they act as one.
+  hologram:
+    # Text to display above the corpse
+    # Placeholders: {player} (dead player's name)
+    text: "&c&l✟ &7{player}"
+    text2: "&4&l{time}"
+    
+    # Y offset for hologram position (relative to death location)
+    # Positive = higher, Negative = lower
+    offset-y: 1.4
+    
+    # Y offset for text2 position (relative to text position, only when separate: true)
+    # Positive = higher than text, Negative = lower than text
+    # If not specified, defaults to text2 appearing 0.25 blocks below text
+    text2-offset-y: 0.25
+    
+    # If true, creates a separate armor stand for the hologram (more flexible positioning)
+    # If false, the hologram text is on the same armor stand as the head
+    separate: true
+  
+  # Head (floating player head)
+  head:
+    # Y offset for head position (relative to death location)
+    # Positive = higher, Negative = lower
+    # Note: If separate hologram is enabled, this only affects the head position
+    offset-y: -1.4
+
+# Messages for the reviver when interaction fails
+reviver:
+  # When player doesn't have the resurrection item
+  no-item-message: "&cYou need a resurrection item to revive this player!"
+  
+  # When item activator doesn't match (e.g., item only allows LEFT_CLICK)
+  wrong-activator-message: "&cThis item cannot be used to revive players!"
+  
+  # When item requires shift but player isn't sneaking
+  need-shift-message: "&cYou must be sneaking to use this item!"
+

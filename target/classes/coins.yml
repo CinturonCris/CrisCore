@@ -1,0 +1,19 @@
+name: "Coins"
+symbol: "⛁"
+
+format:
+  use-thousands-separator: true
+  decimals: 2
+  short-scale:
+    enabled: true
+    k: "K"
+    m: "M"
+    b: "B"
+
+messages:
+  disabled: "&cCoins system is disabled."
+  balance-header: "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  balance-title: "&6&l%currency% &7Balance"
+  balance-amount: "&7Your balance: &6%symbol% %amount%"
+  balance-footer: "&7Use &f/heart shop &7to spend your coins!"
+  balance-separator: "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"

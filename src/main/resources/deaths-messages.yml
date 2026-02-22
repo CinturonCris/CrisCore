@@ -1,0 +1,157 @@
+natural:
+  fall: "&c☠ &e{player} &7fell from a high place"
+  fall_accident: "&c☠ &e{player} &7fell off a ladder"
+  fall_ladder: "&c☠ &e{player} &7fell off a ladder"
+  fall_vines: "&c☠ &e{player} &7fell off some vines"
+  fall_weeping_vines: "&c☠ &e{player} &7fell off some weeping vines"
+  fall_twisting_vines: "&c☠ &e{player} &7fell off some twisting vines"
+  fall_scaffolding: "&c☠ &e{player} &7fell off scaffolding"
+  fall_other_climbable: "&c☠ &e{player} &7fell while climbing"
+  doomed_to_fall: "&c☠ &e{player} &7fell too far and was finished by &c{killer}"
+  
+  lava: "&c☠ &e{player} &7tried to swim in lava"
+  lava_combat: "&c☠ &e{player} &7tried to swim in lava to escape &c{killer}"
+  lava_escape: "&c☠ &e{player} &7tried to swim in lava to escape &c{killer}"
+  
+  fire: "&c🔥 &e{player} &7went up in flames"
+  fire_combat: "&c🔥 &e{player} &7burned to death whilst fighting &c{killer}"
+  
+  drowning: "&c☠ &e{player} &7drowned"
+  drowning_escape: "&c☠ &e{player} &7drowned whilst trying to escape &c{killer}"
+  
+  lightning: "&e⚡ &e{player} &7was struck by lightning"
+  
+  suffocation: "&c☠ &e{player} &7suffocated in a wall"
+  suffocation_combat: "&c☠ &e{player} &7suffocated in a wall whilst fighting &c{killer}"
+  
+  void: "&c☠ &e{player} &7fell out of the world"
+  
+  starve: "&c☠ &e{player} &7starved to death"
+  
+  cactus: "&c🌵 &e{player} &7was pricked to death"
+  cactus_escape: "&c🌵 &e{player} &7walked into a cactus whilst trying to escape &c{killer}"
+  
+  berry_bush: "&c☠ &e{player} &7was poked to death by a sweet berry bush"
+  berry_bush_escape: "&c☠ &e{player} &7was poked to death by a sweet berry bush whilst trying to escape &c{killer}"
+  
+  explosion: "&c💥 &e{player} &7blew up"
+  explosion_combat: "&c💥 &e{player} &7was blown up during combat with &c{killer}"
+  explosion_player: "&c💥 &e{player} &7was blown up by &c{killer}"
+  
+  magic: "&d✦ &e{player} &7was killed by magic"
+  magic_player: "&d✦ &e{player} &7was killed by &c{killer} &7using magic"
+  
+  wither: "&8☠ &e{player} &7withered away"
+  wither_escape: "&8☠ &e{player} &7withered away whilst fighting &c{killer}"
+  
+  dragon_breath: "&5☠ &e{player} &7was roasted in dragon breath"
+  dragon_breath_escape: "&5☠ &e{player} &7was roasted in dragon breath by &c{killer}"
+  
+  anvil: "&7☠ &e{player} &7was squashed by a falling anvil"
+  anvil_escape: "&7☠ &e{player} &7was squashed by a falling anvil whilst fighting &c{killer}"
+  
+  falling_block: "&7☠ &e{player} &7was squashed by a falling block"
+  falling_block_escape: "&7☠ &e{player} &7was squashed by a falling block whilst fighting &c{killer}"
+  
+  stalactite: "&7☠ &e{player} &7was skewered by a falling stalactite"
+  stalactite_escape: "&7☠ &e{player} &7was skewered by a falling stalactite whilst fighting &c{killer}"
+  
+  dripstone: "&7☠ &e{player} &7was impaled on a stalagmite"
+  dripstone_escape: "&7☠ &e{player} &7was impaled on a stalagmite whilst fighting &c{killer}"
+  
+  freeze: "&b❄ &e{player} &7froze to death"
+  freeze_escape: "&b❄ &e{player} &7was frozen to death by &c{killer}"
+  
+  hot_floor: "&c☠ &e{player} &7discovered the floor was lava"
+  hot_floor_combat: "&c☠ &e{player} &7walked into danger zone due to &c{killer}"
+  
+  cramming: "&c☠ &e{player} &7was squished too much"
+  cramming_escape: "&c☠ &e{player} &7was squashed by &c{killer}"
+  
+  dryout: "&c☠ &e{player} &7died from dehydration"
+  dryout_escape: "&c☠ &e{player} &7died from dehydration whilst trying to escape &c{killer}"
+  
+  flyIntoWall: "&c☠ &e{player} &7experienced kinetic energy"
+  flyIntoWall_escape: "&c☠ &e{player} &7experienced kinetic energy whilst trying to escape &c{killer}"
+  
+  sonic_boom: "&9☠ &e{player} &7was obliterated by a sonically-charged shriek"
+  sonic_boom_escape: "&9☠ &e{player} &7was obliterated by a sonically-charged shriek whilst trying to escape &c{killer}"
+
+# ====================================
+# moooooooobs
+# ====================================
+mob:
+  zombie: "&c⚔ &e{player} &7was slain by &aZombie"
+  skeleton: "&c⚔ &e{player} &7was shot by &fSkeleton"
+  spider: "&c⚔ &e{player} &7was slain by &8Spider"
+  creeper: "&c💥 &e{player} &7was blown up by &aCreeper"
+  enderman: "&c⚔ &e{player} &7was slain by &5Enderman"
+  cave_spider: "&c⚔ &e{player} &7was slain by &8Cave Spider"
+  silverfish: "&c⚔ &e{player} &7was slain by &7Silverfish"
+  blaze: "&c🔥 &e{player} &7was burnt to a crisp by &6Blaze"
+  witch: "&c⚔ &e{player} &7was killed by &5Witch &7using magic"
+  slime: "&c⚔ &e{player} &7was slain by &aSlime"
+  magma_cube: "&c⚔ &e{player} &7was slain by &6Magma Cube"
+  ghast: "&c🔥 &e{player} &7was fireballed by &fGhast"
+  phantom: "&c⚔ &e{player} &7was slain by &9Phantom"
+  drowned: "&c⚔ &e{player} &7was drowned by &bDrowned"
+  husk: "&c⚔ &e{player} &7was slain by &6Husk"
+  stray: "&c⚔ &e{player} &7was shot by &fStray"
+  vindicator: "&c⚔ &e{player} &7was slain by &8Vindicator"
+  evoker: "&c⚔ &e{player} &7was slain by &8Evoker &7using magic"
+  vex: "&c⚔ &e{player} &7was slain by &fVex"
+  guardian: "&c⚔ &e{player} &7was killed by &bGuardian"
+  elder_guardian: "&c⚔ &e{player} &7was killed by &bElder Guardian"
+  shulker: "&c⚔ &e{player} &7was shot by &5Shulker"
+  hoglin: "&c⚔ &e{player} &7was slain by &4Hoglin"
+  piglin: "&c⚔ &e{player} &7was slain by &dPiglin"
+  piglin_brute: "&c⚔ &e{player} &7was slain by &4Piglin Brute"
+  zoglin: "&c⚔ &e{player} &7was slain by &4Zoglin"
+  wither_skeleton: "&c⚔ &e{player} &7was slain by &8Wither Skeleton"
+  endermite: "&c⚔ &e{player} &7was slain by &5Endermite"
+  ravager: "&c⚔ &e{player} &7was slain by &8Ravager"
+  pillager: "&c⚔ &e{player} &7was shot by &8Pillager"
+  warden: "&c⚔ &e{player} &7was slain by &1Warden"
+  
+  # Bosses
+  wither: "&8☠ &e{player} &7was slain by &8Wither"
+  ender_dragon: "&5☠ &e{player} &7was slain by &5Ender Dragon"
+  
+  # Otros
+  iron_golem: "&c⚔ &e{player} &7was slain by &7Iron Golem"
+  polar_bear: "&c⚔ &e{player} &7was slain by &fPolar Bear"
+  llama: "&c⚔ &e{player} &7was slain by &eLlama"
+  pufferfish: "&c⚔ &e{player} &7was killed by &6Pufferfish"
+  bee: "&c⚔ &e{player} &7was stung to death by &6Bee"
+  wolf: "&c⚔ &e{player} &7was slain by &7Wolf"
+  goat: "&c⚔ &e{player} &7was rammed by &7Goat"
+  
+  generic: "&c⚔ &e{player} &7was slain by &c{mob}"
+
+# ====================================
+# player pvp
+# ====================================
+pvp:
+  default: "&c⚔ &e{player} &7was slain by &c{killer}"
+  item: "&c⚔ &e{player} &7was slain by &c{killer} &7using &f{item}"
+  
+  arrow: "&c🏹 &e{player} &7was shot by &c{killer}"
+  arrow_item: "&c🏹 &e{player} &7was shot by &c{killer} &7using &f{item}"
+  
+  trident: "&c⚔ &e{player} &7was impaled by &c{killer}"
+  trident_item: "&c⚔ &e{player} &7was impaled by &c{killer} &7using &f{item}"
+  
+  fireball: "&c🔥 &e{player} &7was fireballed by &c{killer}"
+  fireball_item: "&c🔥 &e{player} &7was fireballed by &c{killer} &7using &f{item}"
+
+# ====================================
+# others
+# ====================================
+other:
+  thorns: "&c⚔ &e{player} &7was killed trying to hurt &c{killer}"
+  indirectMagic: "&d✦ &e{player} &7was killed by &c{killer} &7using magic"
+  fireworks: "&c🎆 &e{player} &7went off with a bang"
+  fireworks_item: "&c🎆 &e{player} &7went off with a bang due to a firework fired from &f{item} &7by &c{killer}"
+  
+  unknown: "&c☠ &e{player} &7died"
+kill-format: "&c⚔ &f%killer% &7stole &c%amount% &7heart(s) from &f%victim%&7!"

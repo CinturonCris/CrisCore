@@ -1,0 +1,112 @@
+# Vanilla farm shop example - sells seeds and plants
+title: "&8&lFarm Shop"
+gui:
+  size: 27
+  background:
+    material: "BLACK_STAINED_GLASS_PANE"
+    decoration-range: "border"
+global-lore:
+  - ""
+  - "&7&r-----------------------------"
+  - "&7Price: &6${price}"
+  - "&aClick to buy"
+items:
+  wheat_seeds:
+    slot: 10
+    material: WHEAT_SEEDS
+    name: "&e&lWheat Seeds"
+    lore:
+      - "&7Grow wheat in your farm"
+      - "&7Basic crop for bread"
+    price: 25
+    quantity-buy: 8
+    stack-size: 8
+      
+  carrot:
+    slot: 11
+    material: CARROT
+    name: "&6&lCarrots"
+    lore:
+      - "&7Golden vegetable"
+      - "&7Great for health"
+    price: 50
+    quantity-buy: 4
+    stack-size: 4
+      
+  potato:
+    slot: 12
+    material: POTATO
+    name: "&7&lPotatoes"
+    lore:
+      - "&7Simple farm food"
+      - "&7Baked or raw"
+    price: 45
+    quantity-buy: 4
+    stack-size: 4
+      
+  beetroot_seeds:
+    slot: 13
+    material: BEETROOT_SEEDS
+    name: "&c&lBeetroot Seeds"
+    lore:
+      - "&7Red vegetable seeds"
+      - "&7Decorative crop"
+    price: 30
+    quantity-buy: 8
+    stack-size: 8
+    glow: false
+    Hiders:
+      - HIDE_ATTRIBUTES
+      
+  melon_seeds:
+    slot: 14
+    material: MELON_SEEDS
+    name: "&a&lMelon Seeds"
+    lore:
+      - "&7Grow sweet melons"
+      - "&7Juicy and delicious"
+    price: 40
+    quantity-buy: 8
+    stack-size: 8
+    glow: false
+    Hiders:
+      - HIDE_ATTRIBUTES
+      
+  pumpkin_seeds:
+    slot: 15
+    material: PUMPKIN_SEEDS
+    name: "&6&lPumpkin Seeds"
+    lore:
+      - "&7Halloween decoration"
+      - "&7Great for pies"
+    price: 35
+    quantity-buy: 8
+    stack-size: 8
+    glow: false
+    Hiders:
+      - HIDE_ATTRIBUTES
+      
+  bone_meal:
+    slot: 16
+    material: BONE_MEAL
+    name: "&f&lBone Meal"
+    lore:
+      - "&7Fertilizer for crops"
+      - "&7Instant growth boost"
+    price: 100
+    quantity-buy: 3
+    stack-size: 3
+    glow: true
+    Hiders:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+      
+  close_button:
+    slot: 22
+    material: BARRIER
+    name: "&c&lClose Shop"
+    lore:
+      - "&7Click to close"
+    action: "CLOSE"
+    sound: "UI_BUTTON_CLICK"
+

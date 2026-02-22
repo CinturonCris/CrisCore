@@ -1,0 +1,36 @@
+enabled: false
+duration: 900
+
+messages:
+  start:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&c&lCHAOS MODE ACTIVATED!"
+    - "&7Randomness takes over the battlefield!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  end:
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    - "&7Order has been restored!"
+    - "&8&m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  interval:
+    - "&c&lCHAOS &7still active for &f%time_left%&7!"
+  interval-seconds: 180
+
+valid-worlds: []
+
+commands: # Optional custom commands to run when the event starts/ends
+  start:
+    - "difficulty hard"
+  end:
+    - "difficulty normal"
+
+effects:
+  particle: "CLOUD"
+  sound: "ENTITY_ENDERDRAGON_GROWL"
+
+multipliers:
+  lifesteal: 0.5
+  mob-drops: 3.0
+  player-kill-drops: 3.0
+  mob-health: 0.5
+  mob-damage: 2.0
+

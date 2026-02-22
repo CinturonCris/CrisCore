@@ -1,0 +1,94 @@
+# ==========================================
+# CrisStealCore Custom Item Configuration
+# ==========================================
+# This file shows all available options for creating custom items
+# Copy this file and modify the values to create new items
+#
+# Basic Item Properties:
+# - name: Display name with color codes (&c = red, &7 = gray, etc.)
+# - material: Base64 head texture or material name (STONE, DIAMOND, etc.)
+# - lore: Description lines for the item
+#
+# Cooldown and Permissions:
+# - cooldown: Cooldown in ticks (20 ticks = 1 second), set 0 to disable
+# - need-permission: Whether this item requires permission
+#   - node: Permission node required
+#   - message: Message when no permission
+#
+# Visual Properties:
+# - glow: Gives the item a glowing/enchanted effect
+# - unbreakable: Makes the item unbreakable
+# - custom-model-data: Custom model data for resource pack textures (optional)
+# - consume-use: Item disappears when used
+#
+# Item Flags (hide certain properties):
+# - Hiders:
+#   - 'HIDE_ATTRIBUTES'
+#   - 'HIDE_ENCHANTS'
+#   - 'HIDE_DYE'
+#   - 'HIDE_COLOR'
+#   - 'HIDE_POTION_EFFECT'
+#
+# Behavior Settings:
+# - first-join: Give this item to players on their first join
+# - cancel_place: Prevent placing this item as a block
+# - disable_drop: Prevent dropping this item
+#   - message: Message when trying to drop
+# - disable-world: Worlds where this item is disabled (empty = all worlds allowed)
+#
+# Effects Settings:
+# - sound: Sound to play when item is used successfully
+# - particles-success: Particle effect when item is used successfully
+# - particles-denied: Particle effect when item use is denied (permission/cooldown)
+#
+# Display Messages (optional):
+# - title: Title message configuration
+#   - message: Title text to display
+#   - fade-in: Fade in time in ticks (default: 10)
+#   - stay: Stay time in ticks (default: 70)
+#   - fade-out: Fade out time in ticks (default: 20)
+# - subtitle: Subtitle message (appears below title)
+#   - message: Subtitle text to display
+# - actionbar: Action bar message (appears above hotbar)
+#   - message: Action bar text to display
+#
+# Item Activation:
+# - activators: You can create multiple activators
+#   - option: ALL_CLICK, RIGHT_CLICK, LEFT_CLICK, SHIFT_RIGHT_CLICK, SHIFT_LEFT_CLICK, DROP_ACTIVATE
+#   - commands: Commands to execute when activated (%player_name% = player's name)
+#   - messages: Messages to send (on-cooldown, when-using)
+
+name: "&cHeart &4I"
+material: RED_DYE
+lore:
+  - "&7You will receive &c❤ 1 &7heart upon consumption."
+  - "&7"
+  - "&eSecond click to activate"
+  - "&7★☆☆☆☆"
+cooldown: 60
+cancel_place: false
+need-permission: false
+glow: true
+unbreakable: false
+consume-use: true
+disable-world: [example_world, example_world_2]
+Hiders:
+  - HIDE_ATTRIBUTES
+  - HIDE_ENCHANTS
+first-join: true
+disable_drop: true
+disable_drop_message: "&c&lCrisStealCore &7- &cYou cannot drop this precious heart!"
+activators:
+  example1:
+    option: ALL_CLICK
+    sound: EXPERIENCE_ORB_PICKUP
+    particles-success: "HEART"
+    execute-as: CONSOLE    # if true, the command will be executed ignoring the permissions node only for this command and this context.
+    commands:   
+      - "criscoreadmin add healt %player_name% 1"
+    messages:
+      on-cooldown: "&cThis item is on cooldown &c{cooldown}&c!" #PlaceholderAPI support, example: %criscore_cooldown_heart-1%
+      denied_sound: "ENTITY_VILLAGER_NO"
+      particles-denied: "VILLAGER_ANGRY"
+      when-using: "&aYou consumed &cHeart I &aand received 1 heart!"
+
